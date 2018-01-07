@@ -15,5 +15,8 @@ Background loading will take longer, but won't lock up the game while it is load
 `mouse_sensitivityy [amount]`
 configure the mouse sensitivity
 
+`mouse_vlook [true/false]`
+enable vertical mouselook
+
 `iwads_path [path]`
 configure path for the engine to search for iwads in
