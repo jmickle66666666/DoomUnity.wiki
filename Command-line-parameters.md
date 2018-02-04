@@ -12,3 +12,6 @@ Specifies the path of a soundfont to use instead of the default
 
 `-midi` 
 Enables midi/mus playback
+
+`-nomonsters`
+Disables monsters
